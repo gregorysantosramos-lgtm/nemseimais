@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramos Automação - Produtividade Inteligente</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <!-- Logo SVG -->
+                    <svg class="logo-svg" viewBox="0 0 500 150" xmlns="http://www.w3.org/2000/svg">
+                        <g transform="translate(40, 75)">
+                            <circle cx="0" cy="0" r="35" fill="#3d5365"/>
+                            <rect x="-7" y="-45" width="14" height="12" fill="#3d5365"/>
+                            <rect x="-7" y="33" width="14" height="12" fill="#3d5365"/>
+                            <rect x="-45" y="-7" width="12" height="14" fill="#3d5365"/>
+                            <rect x="33" y="-7" width="12" height="14" fill="#3d5365"/>
+                            <g transform="rotate(45)">
+                                <rect x="-7" y="-45" width="14" height="12" fill="#3d5365"/>
+                                <rect x="-7" y="33" width="14" height="12" fill="#3d5365"/>
+                                <rect x="-45" y="-7" width="12" height="14" fill="#3d5365"/>
+                                <rect x="33" y="-7" width="12" height="14" fill="#3d5365"/>
+                            </g>
+                            <circle cx="0" cy="0" r="20" fill="none" stroke="white" stroke-width="5"/>
+                        </g>
+                        <g stroke="#3d5365" stroke-width="3" fill="none">
+                            <path d="M 75 55 L 90 55 L 90 40 L 105 40"/>
+                            <circle cx="90" cy="55" r="3" fill="#3d5365"/>
+                            <circle cx="105" cy="40" r="4" fill="#3d5365"/>
+                            <path d="M 75 75 L 105 75"/>
+                            <circle cx="95" cy="75" r="3" fill="#3d5365"/>
+                            <circle cx="105" cy="75" r="4" fill="#3d5365"/>
+                            <path d="M 75 95 L 90 95 L 90 110 L 105 110"/>
+                            <circle cx="90" cy="95" r="3" fill="#3d5365"/>
+                            <circle cx="105" cy="110" r="4" fill="#3d5365"/>
+                        </g>
+                        <text x="130" y="80" font-family="Arial, sans-serif" font-size="50" font-weight="900" fill="#2c3e50" letter-spacing="3">RAMOS</text>
+                        <text x="130" y="110" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#2c3e50" letter-spacing="6">AUTOMAÇÃO</text>
+                    </svg>
+                </div>
+
+                <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+                <nav class="navbar">
+                    <ul class="nav-menu">
+                        <li><a href="#inicio">Início</a></li>
+                        <li class="dropdown">
+                            <a href="#servicos">Serviços ▾</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#excel">Excel / VBA</a></li>
+                                <li><a href="#project">MS Project</a></li>
+                                <li><a href="#sap">Integração SAP</a></li>
+                                <li><a href="#personalizada">Automação Personalizada</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>Transforme tarefas repetitivas em produtividade através de automações inteligentes</h1>
+            <button class="cta-button" onclick="document.getElementById('contato').scrollIntoView({behavior: 'smooth'})">
+                Solicite Consultoria
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="sobre">
+        <div class="container">
+            <div class="about-content">
+                <div>
+                    <h2>Sobre</h2>
+                    <p>Somos especialistas em automação de processos administrativos, com expertise em Excel, VBA, MS Project e integração de sistemas corporativos, incluindo SAP. Desenvolvemos soluções personalizadas que otimizam rotinas operacionais, aumentam a produtividade e reduzem significativamente o tempo dedicado a tarefas repetitivas.</p>
+                </div>
+                <div class="about-icon"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="servicos">
+        <div class="container">
+            <h2>Nossos Serviços</h2>
+            <div class="services-grid">
+                <div class="service-card" id="excel">
+                    <div class="service-icon">📊</div>
+                    <h3>Excel / VBA</h3>
+                    <p>Desenvolvimento de macros avançadas, dashboards interativos e relatórios automatizados para análise de dados.</p>
+                </div>
+                <div class="service-card" id="project">
+                    <div class="service-icon">📋</div>
+                    <h3>MS Project</h3>
+                    <p>Desenvolvimento de lógicas personalizadas e automatização de cronogramas para gerenciamento eficiente de projetos complexos.</p>
+                </div>
+                <div class="service-card" id="sap">
+                    <div class="service-icon">🔄</div>
+                    <h3>Integração e Automação SAP</h3>
+                    <p>Soluções integradas entre Office e SAP com extração e envio automatizado de dados. Nossos projetos alcançaram redução de até 90% no tempo de execução de processos.</p>
+                </div>
+                <div class="service-card" id="personalizada">
+                    <div class="service-icon">⚡</div>
+                    <h3>Automação Personalizada</h3>
+                    <p>Análise detalhada das necessidades do seu negócio e desenvolvimento de fluxos administrativos personalizados que maximizam eficiência operacional.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contato">
+        <div class="container">
+            <h2>Contato</h2>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <input type="text" placeholder="Nome" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" placeholder="E-mail" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Telefone" required>
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Mensagem" required></textarea>
+                </div>
+                <button type="submit" class="cta-button">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Floating Buttons -->
+    <div class="floating-buttons">
+        <a href="https://wa.me/5519974110270" class="floating-btn" target="_blank" title="WhatsApp">📱</a>
+        <a href="mailto:contato@exemplo.com" class="floating-btn email" title="E-mail">✉️</a>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
